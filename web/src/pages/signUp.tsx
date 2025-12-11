@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Input } from "../components/input";
-import { Button } from "../components/button";
+import { Input } from "../components/Input";
+import { Button } from "../components/Button";
 
 export function SignUp() {
   const [name, setName] = useState("");
