@@ -4,7 +4,9 @@ import LogoutSvg from "../assets/logout.svg";
 export function Header() {
   return (
     <header className="w-full flex items-center justify-between px-28 py-16">
-      <img src={LogoSvg} alt="Logo" />
+      <a href="/">
+      <img src={LogoSvg} alt="Logo"/>
+      </a>
 
       <div className="flex items-center gap-2">
         <span className="text-sm font-semibold text-gray-200">
