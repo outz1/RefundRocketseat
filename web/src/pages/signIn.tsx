@@ -5,7 +5,6 @@ import { Button } from "../components/button";
 export function SignIn() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [loading, setisLoading] = useState(false);
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault()  
@@ -29,6 +28,8 @@ export function SignIn() {
         onChange={(e) => setPassword(e.target.value)}
       />
       <Button type="submit">Entrar</Button>
+
+      <a href="/signUp" className="text-sm font-semibold text-gray-100 mt-10 mb-4 text-center hover:text-green-800 transition ease-linear">Criar uma conta</a>
     </form>
   );
 }
